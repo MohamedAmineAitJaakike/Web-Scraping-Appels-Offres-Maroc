@@ -1,0 +1,46 @@
+type de domaine,Secteur,Nombre
+travaux,"Travaux de voiries, chemins et pistes",218
+travaux,"Travaux hydrauliques, maritimes et fluviaux",48
+travaux,"Travaux d’assainissement, d’eau potable et de réseaux divers",212
+travaux,Construction d'ouvrages d'art,56
+travaux,Travaux d’électricité,155
+travaux,"Aménagement de jardins, d'espaces verts",60
+travaux,Travaux de construction et d’aménagement,373
+travaux,Travaux d’installation,57
+travaux,Terrassements,85
+travaux,"Fondations, injections, parois moulées, sondages et forages",56
+travaux,"Travaux d’étanchéité, isolation, plomberie et menuiserie",52
+travaux,"Travaux de revêtement, platerie et  peinture",48
+travaux,Travaux forestiers,40
+fournitures,Effets d’habillement et accessoires,16
+fournitures,"Matériel et fournitures électriques, électronique, électromécanique et pièces de rechange",93
+fournitures,"Matériel technique, de lutte contre l’incendie et pièces de rechange",80
+fournitures,"Matériel de transport, pièces de rechange et pneumatiques",64
+fournitures,"Matériel, mobilier et fournitures de bureau",127
+fournitures,"Matériel informatique, logiciels et pièces de rechanges",140
+fournitures,"Engins de chantier, matériel de manutention et de levage",18
+fournitures,"Documentation,  manuels, fournitures scolaires et d’enseignement",9
+fournitures,"Equipements et produits médicaux, pharmaceutiques et de laboratoire",122
+fournitures,"Produits alimentaires, d’élevage, de la pêche, d’agriculture, d’horticulture et pépinière",40
+fournitures,"Matériaux de construction, plomberie, quincaillerie et outillages",33
+fournitures,"Imprimés, produits d’impression, de reproduction, et de photographie",40
+fournitures,"Produits chimiques, de nettoyage, insecticides",18
+fournitures,"Matériel et articles de literie, de couchage, de cuisine et de buanderie",16
+fournitures,"Produits pétroliers, carburants, lubrifiants et produits de chauffage",15
+fournitures,"Matériel et articles de sport, médailles, effigies et drapeaux",13
+fournitures,"Matières premières et produits de textile, cuir, caoutchouc et plastique",9
+fournitures,"Location avec option d’achat de biens, d’équipements de matériel et d’outillage",8
+fournitures,"Objets d’art, articles artistiques, de divertissement et de médiathèque",1
+services,Services de location sans option d’achat,82
+services,Services d’assurance,1
+services,Services architecturales et topographiques,132
+services,Services courants,49
+services,"Conseil, audit et assistance à maitrise d’ouvrage (à l’exception du domaine des nouvelles technologies)",116
+services,"Nettoyage, gardiennage, entretien et maintenance",300
+services,Etudes d’ingénierie,248
+services,"Prestations d’essais, de contrôle et de laboratoire",109
+services,"Services d’hôtellerie, hébergement, restauration, événementiel et marketing",110
+services,"Transport, collecte et services connexes",27
+services,Services de technologies de l'information et télécommunications,28
+services,"Services de santé, vétérinaire",13
+services,"Services agricoles, d’élevage, de pêche",12

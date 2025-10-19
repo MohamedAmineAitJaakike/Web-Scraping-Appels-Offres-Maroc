@@ -1,0 +1,222 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: rgb(7, 7, 38);
+    margin: 10px;
+    font-family: "Nunito", sans-serif;
+}
+
+.barre {
+    margin-right: 35px;
+    display: flex;
+    justify-content: space-around;
+    width: 40%;
+    border-bottom: 2px solid gray;
+    border-radius: 50px 50px 50px 50px;
+    padding: 10px;
+     margin-bottom: 10px;
+}
+
+.barre button {
+    padding-block: 10px;
+    padding-inline: 18px;
+    border-radius: 18px;
+    border-style: none;
+    background-color: rgb(50, 88, 95);
+    cursor: pointer;
+    border-radius: 23px 0;
+    backdrop-filter: blur(80px);
+}
+
+.barre .support {
+    background-color: rgb(149, 168, 168);
+    backdrop-filter: blur(80px);
+}
+
+.barre .support:hover {
+    background-color: rgb(50, 88, 95);
+    transition: 0.3s;
+    transform: scale(1.05);
+}
+
+.barre button:hover {
+    background-color: rgb(149, 168, 168);
+    transition: 0.3s;
+    transform: scale(1.05);
+}
+
+.barre button a {
+    text-decoration: none;
+    font-size: 13.5px;
+    color: rgb(0, 0, 0);
+    letter-spacing: 1.2px;
+    font-weight: 600;
+}
+
+.logo img {
+    width: 100px; 
+    margin-left: 10px;
+    margin-bottom: 10px;
+}
+
+nav {
+    width: 100vw;
+    height: 60px; 
+    border-bottom: 3px solid rgb(116, 108, 108);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px; 
+}
+
+.content {
+    width: 80%;
+    height: 450px;
+    margin-top: 100px;
+    margin: 100px;
+    display: flex;
+    flex-direction: row;
+    border-radius: 50px;
+    backdrop-filter: blur(100px);
+    border-radius: 23px 21px 201px 201px;
+    background-color: rgb(7, 7, 38);
+    overflow: hidden;
+    color: antiquewhite;
+}
+
+.title_description {
+    width: 50%;
+    color: rgb(0, 0, 0);
+    background-color: rgb(50, 88, 95);
+    border-radius: 20px 400px 0px 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    animation: slideInFromLeft 2.5s forwards; 
+}
+
+.title_description .title {
+    text-align: center;
+    margin-bottom: 60px;
+    margin-right: 130px;
+    font-size: 35px;
+    color: rgb(255, 255, 255);
+}
+
+.title_description .description {
+    text-align: center;
+    color: black;
+    font-size: 15px;
+    margin-inline: 60px;
+    margin-top: 20px;
+}
+
+.title_description .description p {
+    word-spacing: 3px;
+    font-weight: 600;
+}
+
+.container_form {
+    box-shadow: 0px 0px 8px 2px rgb(27, 89, 110);
+    border-radius: 220px 0 150px 0;
+    width: 400px;
+    height: 400px;
+    margin-inline: 180px;
+    background-color: rgba(7, 7, 38, 0.5);
+    backdrop-filter: blur(50px);
+    flex-direction: column;
+    margin-right: 20px;
+    margin-left: 100px;
+}
+
+.form {
+    width: 50%;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 400px 20px 200px 0px;
+    background-color: rgb(50, 88, 95);
+    animation: slideInFromRight 2.5s forwards; 
+}
+
+.title_form {
+    text-align: center;
+    margin: 20px;
+    font-size: 25px;
+    color: rgb(107, 168, 206);
+    text-shadow: 0 0 1px rgb(245, 233, 233);
+}
+
+
+.inputs_form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-inline: 70px;
+    margin-top: 40px;
+}
+
+.inputs_form label {
+    margin-top: 20px;
+    color: rgb(224, 197, 197);
+    font-weight: 700;
+}
+
+.inputs_form input {
+    border-radius: 10px;
+    padding: 7px;
+    margin-block: 5px;
+    border-style: none;
+}
+
+.inputs_form .submit {
+    margin-top: 40px;
+    font-size: 15px;
+    font-weight: 800;
+    background-color: rgb(107, 168, 206);
+    letter-spacing: 1.5px;
+    cursor: pointer;
+    border-radius: 20px;
+    border-style: none;
+    padding: 4px;
+}
+
+.inputs_form .submit:hover {
+    background-color: rgb(48, 120, 53);
+    color: white;
+}
+
+p {
+    line-height: 1.6;
+}
+
+
+@keyframes slideInFromLeft {
+    0% {
+        transform: translateX(-100%);
+        opacity: 0;
+    }
+    100% {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideInFromRight {
+    0% {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    100% {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
